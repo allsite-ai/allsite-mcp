@@ -1,0 +1,22 @@
+# Allsite MCP
+
+> In development. Dev or approved pilot only. Require human approval for writes.
+
+## Choose a route
+- [Local DWG on Windows](https://github.com/allsite-ai/allsite-mcp/blob/main/README.md#local-windows-plugin)
+- [Hosted projects via HTTP (pilot)](https://github.com/allsite-ai/allsite-mcp/blob/main/README.md#direct-http)
+- [Hosted projects via stdio bridge (pilot)](https://github.com/allsite-ai/allsite-mcp/blob/main/README.md#administrator-provisioned-pilot-bridge)
+- [Managed Copilot pilot](https://github.com/allsite-ai/allsite-mcp/blob/main/docs/m365-admin-checklist.md)
+
+## Start
+- [Operating rules](https://github.com/allsite-ai/allsite-mcp/blob/main/AGENTS.md)
+- [Get the Allsite Civil 3D Extension on Autodesk Marketplace](https://marketplace.autodesk.com/apps/e5d9afed-7c04-4302-9c0a-a8c3b604030e)
+- [Official Allsite installation guide](https://support.allsite.ai/en/articles/11720070-installing-the-allsite-ai-civil-3d-extension)
+- [Connection guide](https://github.com/allsite-ai/allsite-mcp/blob/main/README.md)
+- [Tool catalogue](https://github.com/allsite-ai/allsite-mcp/blob/main/docs/tools.md)
+- [Recipes](https://github.com/allsite-ai/allsite-mcp/blob/main/recipes/README.md)
+- [Configure project settings from standards (hosted pilot)](https://github.com/allsite-ai/allsite-mcp/blob/main/recipes/configure-project-settings.md)
+- [Claude and Codex skills](https://github.com/allsite-ai/allsite-mcp/blob/main/skills/README.md)
+- [Examples](https://github.com/allsite-ai/allsite-mcp/blob/main/examples/README.md)
+- [Troubleshooting](https://github.com/allsite-ai/allsite-mcp/blob/main/troubleshooting.md)
+- [Reporting security issues](https://github.com/allsite-ai/allsite-mcp/blob/main/SECURITY.md)

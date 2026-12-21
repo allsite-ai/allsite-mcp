@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "allsite_civil3d": {
+      "command": "<ABSOLUTE_MCP_ROOT>\\versions\\<VERSION>\\Allsite.Civil3D.Mcp.exe",
+      "args": []
+    }
+  }
+}

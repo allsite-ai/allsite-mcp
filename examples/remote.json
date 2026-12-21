@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "allsite_civil_api": {
+      "type": "http",
+      "url": "https://<HOST>/<CIVIL_API_ROUTE>/mcp"
+    }
+  }
+}
