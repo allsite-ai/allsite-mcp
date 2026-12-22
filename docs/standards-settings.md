@@ -2,7 +2,7 @@
 
 > **In development.** Available only on Dev. It may change and is not part of the standard Allsite product.
 
-The **Allsite Dev** agent in Microsoft 365 Copilot can read an engineering standard and propose Level AI and Service AI settings for your project. Every value comes with the quote and page it came from. You review the draft in Allsite and decide whether to apply it. No open drawing is needed.
+The **Allsite.ai Dev** agent in Microsoft 365 Copilot can read an engineering standard and propose Level AI and Service AI settings for your project. Every value comes with the quote and page it came from. You review the draft in Allsite and decide whether to apply it. No open drawing is needed.
 
 ## How it works
 

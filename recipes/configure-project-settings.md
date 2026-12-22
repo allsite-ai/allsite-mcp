@@ -4,7 +4,7 @@
 
 ## Connect to your practice project
 
-- **Microsoft 365 Copilot.** Ask IT for the **Allsite Dev** [pilot agent](../docs/m365-admin-checklist.md) with standards drafting enabled. Start a new chat with that agent after an update. Connect with the work account you use in Allsite. A project-listing agent alone cannot save drafts.
+- **Microsoft 365 Copilot.** Ask IT for the **Allsite.ai Dev** [pilot agent](../docs/m365-admin-checklist.md) with standards drafting enabled. Start a new chat with that agent after an update. Connect with the work account you use in Allsite. A project-listing agent alone cannot save drafts.
 - **Claude Code.** Use your administrator’s [hosted bridge](../README.md#administrator-provisioned-pilot-bridge). Check the server in your client, complete the private sign-in and keep that session open. Check `allsite_status` and confirm the hosted tools have loaded. This route is still being tested.
 
 Ask the assistant to confirm the approved Dev environment, project name, key and units against Allsite. Check that `civil3d_save_standards_draft` and `civil3d_get_standards_draft` are available. If anything is missing or the account differs, [stop and check the connection](../troubleshooting.md).
