@@ -16,6 +16,7 @@
 - [Tool catalogue](https://github.com/allsite-ai/allsite-mcp/blob/main/docs/tools.md)
 - [Recipes](https://github.com/allsite-ai/allsite-mcp/blob/main/recipes/README.md)
 - [Configure project settings from standards (hosted pilot)](https://github.com/allsite-ai/allsite-mcp/blob/main/recipes/configure-project-settings.md)
+- [Settings Copilot can propose from standards (Dev only)](https://github.com/allsite-ai/allsite-mcp/blob/main/docs/standards-settings.md)
 - [Claude and Codex skills](https://github.com/allsite-ai/allsite-mcp/blob/main/skills/README.md)
 - [Examples](https://github.com/allsite-ai/allsite-mcp/blob/main/examples/README.md)
 - [Troubleshooting](https://github.com/allsite-ai/allsite-mcp/blob/main/troubleshooting.md)

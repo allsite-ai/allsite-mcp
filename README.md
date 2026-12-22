@@ -12,7 +12,11 @@ Allsite helps civil designers grade sites, build corridors and design services i
 | [Hosted Civil API](#hosted-civil-api-pilot) (pilot) | Projects and runs without opening Civil 3D | `list_projects` |
 | [Microsoft 365 Copilot](docs/m365-admin-checklist.md) (pilot only) | Managed deployment or IT-approved personal upload in Teams web | Ask “List my projects” and verify the results in Allsite |
 
-[Tools](docs/tools.md) · [Recipes](recipes/README.md) · [Skills](skills/README.md) · [Configs and prompts](examples/README.md) · [Troubleshooting](troubleshooting.md) · [Allsite setup guide](https://support.allsite.ai/en/articles/19157501-mcp-with-allsite-in-development)
+[Tools](docs/tools.md) · [Settings from standards](docs/standards-settings.md) · [Recipes](recipes/README.md) · [Skills](skills/README.md) · [Configs and prompts](examples/README.md) · [Troubleshooting](troubleshooting.md) · [Allsite setup guide](https://support.allsite.ai/en/articles/19157501-mcp-with-allsite-in-development)
+
+## What Copilot can do with standards
+
+The **Allsite Dev** agent can find your project, read a standards PDF and propose Level AI and Service AI settings with the quote and page for each value. It saves a draft and gives you a review link. Nothing changes until you choose **Apply proposal** in Allsite. See [the settings it covers, example prompts and limits](docs/standards-settings.md).
 
 ## Local Windows plugin
 
