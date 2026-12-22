@@ -16,7 +16,7 @@ Allsite helps civil designers grade sites, build corridors and design services i
 
 ## What Copilot can do with standards
 
-The **Allsite Dev** agent can find your project, read a standards PDF and propose Level AI and Service AI settings with the quote and page for each value. It saves a draft and gives you a review link. Nothing changes until you choose **Apply proposal** in Allsite. See [the settings it covers, example prompts and limits](docs/standards-settings.md).
+The **Allsite.ai Dev** agent can find your project, read a standards PDF and propose Level AI and Service AI settings with the quote and page for each value. It saves a draft and gives you a review link. Nothing changes until you choose **Apply proposal** in Allsite. See [the settings it covers, example prompts and limits](docs/standards-settings.md).
 
 ## Local Windows plugin
 
