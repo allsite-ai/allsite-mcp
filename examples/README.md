@@ -11,5 +11,6 @@ The three pinned Windows examples are **standard channel only**. Start with [Acc
 
 - “List my open drawings and the active drawing’s surfaces. Read only.”
 - “Which Allsite projects can I access? Wait for me to pick one before listing recent jobs.”
+- “Read the attached design manual and propose Level AI settings for driveways, yard slopes and protective slopes. Show the quote and page for each value, leave retaining walls out, and save a draft for me to review.” ([Copilot, Dev only](../docs/standards-settings.md))
 - “Check road alignments and show gaps by station. Ask before any tool that draws markers.”
 - “Compare lot grades and ponding in these two reports. Flag missing evidence and leave the drawing unchanged.”
