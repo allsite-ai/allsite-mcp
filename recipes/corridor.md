@@ -1,5 +1,7 @@
 # Create Corridor, check quality and rebuild
 
+> **Dev pilot only.** Allsite MCP is not yet in production.
+
 **[Verify Dev first](README.md#verify-dev-first)** · [Rules](../AGENTS.md) · [Tools](../docs/tools.md)
 
 1. **Branch first.** New network → Create. Existing corridor after a profile edit → Rebuild. If unsure, stop. Check profiles, targets and terrain with `civil3d_get_alignments` and `civil3d_check_surface`.

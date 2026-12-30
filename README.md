@@ -1,6 +1,6 @@
 # Allsite MCP
 
-> **In development.** These features are available only on Dev or through an approved pilot. They may change and are not part of the standard Allsite product.
+> **Dev pilot only.** Allsite MCP is not yet in production.
 
 Allsite helps civil designers grade sites, build corridors and design services in Autodesk Civil 3D. Model Context Protocol (MCP) lets an agent inspect drawings, query projects and invoke design workflows through named tools.
 
@@ -16,7 +16,7 @@ Allsite helps civil designers grade sites, build corridors and design services i
 
 ## What Copilot can do with standards
 
-The **Allsite.ai Dev** agent can find your project, read a standards PDF and propose Level AI and Service AI settings with the quote and page for each value. It saves a draft and gives you a review link. Nothing changes until you choose **Apply proposal** in Allsite. See [the settings it covers, example prompts and limits](docs/standards-settings.md).
+The **Allsite.ai Dev** agent can find your project and draft Level AI and Service AI settings from a standards PDF. Open the review link in Allsite to check each value against the cited page. Values read from a scan or table image need a manual check. Where prompted, choose **Approve as engineer** for each verified value. Only **Apply proposal** updates the project. See [settings, examples and limits](docs/standards-settings.md).
 
 ## Local Windows plugin
 

@@ -3,6 +3,8 @@ name: allsite-parcels-from-linework
 description: Create Civil 3D parcels (Allsite lots) from a subdivision plan's loose lot linework - lot lines, right-of-way lines and arcs, site boundary - when the lots are not closed polylines. Use when asked to create parcels or lots from lines, layers or a CAD layout, to clean lot linework like MAPCLEAN, or to set lots, parks and road parcels afterwards.
 ---
 
+> **Dev pilot only.** Allsite MCP is not yet in production.
+
 **Operating rules take precedence throughout.** Read first. Confirm the original DWG, project and units. One owner per drawing. Never open linked copies. Ask the engineer before every write, including selection, export, review points and Prepare (which saves the DWG). Require any client approval form. Stop on unsupported tools, ambiguous targets or unexpected results.
 
 # Parcels from lot linework

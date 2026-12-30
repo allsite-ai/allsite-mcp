@@ -1,5 +1,7 @@
 # Service AI including water
 
+> **Dev pilot only.** Allsite MCP is not yet in production.
+
 **[Verify Dev first](README.md#verify-dev-first)** · [Rules](../AGENTS.md) · [Tools](../docs/tools.md)
 
 1. Confirm terrain, grading design and selected networks. For water check `civil3d_get_pressure_networks`, catalogue and live water support. Stop on unsupported combinations.

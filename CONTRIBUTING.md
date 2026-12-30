@@ -1,5 +1,7 @@
 # Improve this guide
 
+> **Dev pilot only.** Allsite MCP is not yet in production.
+
 Open a focused pull request under the [MIT licence](LICENSE) or send feedback to [Allsite support](mailto:support@allsite.ai). Include the client, extension version, expected result and minimal synthetic example. Use [private reporting](SECURITY.md) for vulnerabilities. Remove account identifiers, customer details, secrets and drawing paths. Label pilot-only features. Describe what you checked and any remaining limitations.
 
 ## Refresh the catalogue

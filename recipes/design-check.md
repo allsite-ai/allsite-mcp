@@ -1,5 +1,7 @@
 # Compare runs and check a design
 
+> **Dev pilot only.** Allsite MCP is not yet in production.
+
 **[Verify Dev first](README.md#verify-dev-first)** · [Rules](../AGENTS.md) · [Tools](../docs/tools.md)
 
 1. Identify baseline and candidate job IDs, design options, surfaces, units and applicable criteria. Compare recorded results from each matching load. Never infer job identity from the latest review folder. **Write.** Ask separately before loading each design.

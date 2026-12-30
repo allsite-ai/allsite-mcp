@@ -1,5 +1,7 @@
 # Parcels from linework
 
+> **Dev pilot only.** Allsite MCP is not yet in production.
+
 **[Verify Dev first](README.md#verify-dev-first)** · [Rules](../AGENTS.md) · [Tools](../docs/tools.md) · [allsite-parcels-from-linework](../skills/claude/allsite-parcels-from-linework/SKILL.md)
 
 1. Ask for lot, right-of-way and site boundary layers. Inspect lines, arcs and polylines with `civil3d_get_layer_objects`. Exclude setbacks, labels and centrelines. **Write.** Ask before changing the on-screen selection.

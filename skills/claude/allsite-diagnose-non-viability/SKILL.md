@@ -3,6 +3,8 @@ name: allsite-diagnose-non-viability
 description: Explain why a Level AI run came back non-viable (or what-if) and propose what to change so the site can grade. Use when asked why a site or run is non-viable, why it cannot grade, what the viability spine, range design or constraint profile shows, or how to fix a non-viable Level AI result - reads the run's review results and constraint profiles, plots them over the design, and proposes grade breaks, wall heights, grade changes or settings to relax.
 ---
 
+> **Dev pilot only.** Allsite MCP is not yet in production.
+
 **Operating rules take precedence throughout.** Read first. Confirm the original DWG, project and units. One owner per drawing. Never open linked copies. Ask the engineer before every write, including selection, export, review points and Prepare (which saves the DWG). Require any client approval form. Stop on unsupported tools, ambiguous targets or unexpected results.
 
 # Explain a non-viable Level AI run

@@ -1,5 +1,7 @@
 # Plugin skills
 
+> **Dev pilot only.** Allsite MCP is not yet in production.
+
 The [Claude](claude/) and [Codex](codex/) directories contain guides adapted from the Allsite Civil 3D plugin. Both use `<skill-name>/SKILL.md` with YAML name and description. The plugin already installs them. Use the [Civil 3D ribbon](../README.md#local-windows-plugin) to set up your assistant. Review the [rules](../AGENTS.md). Skills require the live tools.
 
 | Skill | Claude | Codex |
