@@ -25,11 +25,29 @@ For support include client and extension versions, time with time zone, tool nam
 
 Run `ALLSITERELAYSIGNIN` in Civil 3D. Select the Microsoft work account and tenant used by the hosted client. Verify both after sign-in. The local bridge alone does not establish this connection.
 
+## Claude Code Dev from PowerShell
+
+Use the same Windows account as Civil 3D. Sign in to Claude Code privately. Separately, open the original authorised DWG in Civil 3D with the Dev extension and sign in to Allsite with the project account. If sign-in or an account choice is required, pause for the user. A hosted bridge is unnecessary for this route.
+
+Ask before changing the Claude profile. Use the same Claude profile for setup and the new session. If you use `CLAUDE_CONFIG_DIR`, keep it set in this shell. Check `claude plugin list` first. Skip registration if the correct plugin is already enabled. If the Dev marketplace is already listed by `claude plugin marketplace list`, skip the add command. Stop on any failed command.
+
+```powershell
+$market = (Resolve-Path -LiteralPath "$env:LOCALAPPDATA\Allsite\claude-marketplace-installer-dev" -ErrorAction Stop).Path
+claude plugin marketplace add "$market"
+claude plugin install allsite-civil3d-dev@allsite-installer-dev --scope user
+claude plugin list
+claude mcp list
+```
+
+If the folder is missing, open Civil 3D once with the Dev extension or ask your administrator to repair it. Never substitute the standard installer. Start a new local Claude Code session in the same profile. Safe mode disables installed plugins and strict MCP configuration ignores implicit registrations. For a restricted client, ask the operator to expose the approved desktop tools.
+
+Look for `allsite_civil3d` under `allsite-civil3d-dev`. The package also registers a headless server. Use the desktop server for the open drawing. “Connected” confirms server startup only. Follow the [drawing and project checks](recipes/standards.md#local-dev-extension).
+
 ## Missing ribbon options
 
 Try [ribbon setup](README.md#local-windows-plugin) first. If the local bridge is stopped, run `ALLSITEAIMCPSTART` in Civil 3D. To stop it, use `ALLSITEAIMCPSTOP`. For Claude Desktop Chat, review changes with `ALLSITEAIMCPCONFIG`. For plugin setup, confirm the matching marketplace folder exists before using the commands below. Avoid duplicate installations. After setup, restart the client and check the active drawing in a new local session.
 
-The examples below use the standard channel. For Dev, use the matching Dev extension and an authorised test project. Append `-dev` to the marketplace folder and use `allsite-civil3d-dev@allsite-installer-dev` in place of the standard plugin. Keep channels separate.
+For Claude Code on Dev, use [the Dev commands above](#claude-code-dev-from-powershell). The examples below use the standard channel. For Dev, use the matching Dev extension and an authorised test project. Append `-dev` to the marketplace folder and use `allsite-civil3d-dev@allsite-installer-dev` in place of the standard plugin. Keep channels separate.
 
 ### Claude Code or Claude Desktop Code tab
 

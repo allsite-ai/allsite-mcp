@@ -29,7 +29,7 @@ Confirm the approved channel with your administrator first. For Dev, obtain the 
    - **Set up ChatGPT / Codex** for ChatGPT desktop or Codex. Install the Codex CLI with plugin support first.
 4. Restart the assistant and start a local session. Ask “List my open drawings.” Confirm the active drawing path, project and units before continuing. [Recipes require verified Dev](recipes/README.md#verify-dev-first).
 
-If the ribbon option is missing or the assistant cannot see the drawing, see [troubleshooting](troubleshooting.md). A web chat cannot launch the Windows relay.
+If you use Claude Code without the ribbon, follow [Dev setup from PowerShell](troubleshooting.md#claude-code-dev-from-powershell). For grading in the open drawing use the [local standards recipe](recipes/standards.md#local-dev-extension). A web chat cannot launch the Windows relay.
 
 ### Claude Desktop Chat
 
@@ -39,7 +39,7 @@ If the ribbon option is missing or the assistant cannot see the drawing, see [tr
 
 ### Files on Windows
 
-- Under `%LOCALAPPDATA%\Allsite\Mcp\`, `current-version.txt` selects `versions\<ver>\Allsite.Civil3D.Mcp.exe` and `versions\<ver>\Allsite.Civil3D.HeadlessMcp.exe`. Live session registrations are in `registrations\`. Leave these to the extension. Use the plugin launcher for headless so the right runner loads.
+- Under `%LOCALAPPDATA%\Allsite\Mcp\`, the supplied launcher reads `current-version-dev.txt` for Dev or `current-version.txt` for the standard channel. The pointer selects `versions\<ver>\Allsite.Civil3D.Mcp.exe` and `versions\<ver>\Allsite.Civil3D.HeadlessMcp.exe`. Live session registrations are in `registrations\`. Leave these to the extension. Use the plugin launcher for headless so the right runner loads.
 - Claude Chat uses `%APPDATA%\Claude\claude_desktop_config.json` or `%LOCALAPPDATA%\Claude-Data\<package>\claude_desktop_config.json` (MSIX). **Settings → Developer → Edit Config** identifies the live file.
 - Claude Code supports `<project>\.mcp.json`. The plugin supplies its own `.mcp.json`. Codex and ChatGPT use `%USERPROFILE%\.codex\config.toml` by default.
 

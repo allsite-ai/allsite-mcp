@@ -16,5 +16,6 @@ Follow [operating rules](../AGENTS.md). **Write** means ask first for that actio
 - [Promote grade breaks](grade-breaks.md)
 - [Service AI including water](service-ai.md)
 - [Compare runs and check a design](design-check.md)
+- [Claude Code with an open Civil 3D drawing · local grading draft](standards.md#local-dev-extension)
 - [Configure project settings from standards in Copilot or Claude Code • hosted pilot](configure-project-settings.md)
 - [Local standards tools and hosted Standards review](standards.md)
