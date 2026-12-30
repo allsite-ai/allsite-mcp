@@ -3,6 +3,8 @@ name: allsite-project-setup
 description: Bring a Civil 3D drawing up to the state an Allsite design run needs. Use when asked to initialise, set up, prepare or link a drawing or project for Allsite, or to convert CAD objects into Allsite feature classes - lots/parcels, road centrelines, road modifiers (curbs), or the earthworks extent, or to geolocate one from an Autodesk Shared Reference Point XML - or before running Level AI or Service AI.
 ---
 
+> **Dev pilot only.** Allsite MCP is not yet in production.
+
 **Operating rules take precedence throughout.** Read first. Confirm the original DWG, project and units. One owner per drawing. Never open linked copies. Ask the engineer before every write, including selection, export, review points and Prepare (which saves the DWG). Require any client approval form. Stop on unsupported tools, ambiguous targets or unexpected results.
 
 # Allsite project setup

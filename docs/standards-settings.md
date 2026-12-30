@@ -1,20 +1,21 @@
 # Set project settings from standards in Copilot
 
-> **In development.** Available only on Dev. It may change and is not part of the standard Allsite product.
+> **Dev pilot only.** Allsite MCP is not yet in production.
 
 The **Allsite.ai Dev** agent in Microsoft 365 Copilot can read an engineering standard and propose Level AI and Service AI settings for your project. Every value comes with the quote and page it came from. You review the draft in Allsite and decide whether to apply it. No open drawing is needed.
 
 ## How it works
 
 1. **Find the project.** Give its name or address. Check the project, units and location Copilot reads back.
-2. **Supply the standard.** Attach the PDF, or ask Copilot to look for the published one. If it cannot read a document, it asks you for the PDF or the passage with its page number.
-3. **Get proposals.** Copilot matches each rule to a setting and converts the units. It shows the exact quote, the PDF page and the printed page number.
-4. **Save a draft.** Copilot saves the proposals and gives you a review link. Your project settings stay as they are.
-5. **Review in Allsite.** Open the link while signed in. Check each value against its source. Settings are marked **Eligible to apply** or **Review only**.
-6. **Decide.** Choose **Apply proposal** to update the eligible settings, or **Decline proposal** to leave the project alone.
+2. **Supply the standard.** Attach an authorised PDF or ask Copilot to find the published edition. If it cannot read the file, share an approved copy and identify the PDF page.
+3. **Save a draft.** Ask for the exact quote, page, units and calculation for each value. Saving the draft gives you a review link and leaves project settings unchanged.
+4. **Check the sources.** Sign in to Allsite and open the latest link. If Allsite is checking a public PDF, refresh when it finishes. Check the cited page against the original. A matching quote alone cannot establish whether a rule applies.
+5. **Review each setting.** Where **Approve as engineer** appears, choose it only after verifying the value. Use **Withdraw approval** to undo that decision before applying. For other editable rows, **Add to changes** lets you enter your own value and reason.
+6. **Decide.** Check the **Eligible to apply** list, then choose **Apply proposal** to save those changes or **Decline proposal** to leave the project alone. Items still marked **Review only** are left out.
 
-<!-- Screenshot placeholder: Copilot reply listing proposed settings with quotes and pages -->
-<!-- Screenshot placeholder: Standards review page with Apply proposal and Decline proposal -->
+### Scanned pages and table images
+
+Values read from images are held for manual checking. Check the row, column, decimal point and units on the original page. If Allsite cannot verify the text, supply a searchable original and the correct PDF page number. Ask for a revised draft if the citation is wrong. Keep your own copy. Automatically fetched PDFs are available for up to five days.
 
 See [Configure project settings from standards](../recipes/configure-project-settings.md) for the full recipe.
 
@@ -27,16 +28,16 @@ See [Configure project settings from standards](../recipes/configure-project-set
 
 - **Nothing is applied from a chat about standards.** Changes from a standard are applied only when you choose **Apply proposal** on the review page.
 - **“Can propose a value” is not a guarantee.** Copilot needs a clear rule with a quote and page. A recommendation, an unofficial copy or a rule that only partly fits is marked **Review only**.
-- **Manual review items are never applied for you.** Copilot can record the rule and its page. You decide the value and enter it in project settings.
+- **Manual review.** If a setting has no editing option on the review page, check the rule yourself and enter the value in project settings.
 - **Walls need care.** Copilot can propose the maximum wall height and whether walls are allowed. Wall design parameters stay with you. A height that triggers a permit or certification is not treated as a maximum height. If you ask Copilot to leave walls out, they are listed as excluded and are not applied.
 - **Some rules belong on each road.** Crossfall, road widths and curb return radii are listed for reference because they are not project settings.
 - **One review can apply up to 20 settings.** Split larger sets into separate drafts. Unused drafts are deleted after 30 days.
 
-Setting names below match Allsite project settings. Some names vary by region.
+Setting names and availability vary by region and project. Check the live setting and the review page before relying on a value.
 
 ## Level AI and shared project settings
 
-Copilot can propose 36 of these settings. The other 12 are flagged for manual review.
+Check the applicable road class and lot type before reviewing grades.
 
 ### Earthworks / Geotech
 
@@ -61,7 +62,7 @@ Residential Grades | Driveway transition max grade change (%) | Can propose a va
 Residential Grades | Front yard max slope (%) | Can propose a value | 
 Residential Grades | Side yard max slope (%) | Can propose a value | 
 Residential Grades | Rear yard max slope (%) | Can propose a value | 
-Residential Grades | Default residential lot grades | Flagged for manual review | Values sit in a table, which the review page cannot apply. Enter them in project settings.
+Residential Grades | Default residential lot grades | Flagged for manual review | Check the residential lot type and enter the default grades in project settings.
 Setback Distances | Default front yard setback distance | Can propose a value | 
 Setback Distances | Default side yard setback distance | Can propose a value | 
 Setback Distances | Default rear yard setback distance | Can propose a value | 
@@ -75,7 +76,7 @@ Buildings | Topsoil below FFL | Can propose a value |
 
 Category | Setting | Copilot | Reason for manual review
 ---|---|---|---
-Roading Standards | Default road/rail grades (minimum and maximum grade, sag and crest K, and the grade change that needs a vertical curve) | Flagged for manual review | Values sit in a table, which the review page cannot apply. Confirm the road class, then enter them in project settings.
+Roading Standards | Default road/rail grades (minimum and maximum grade, sag and crest K, and the grade change that needs a vertical curve) | Can propose supported cells | Confirm the road class and check each proposed cell separately.
 Road Profile Settings | Maximum ponding depth | Can propose a value | 
 Road Profile Settings | Minimum highpoint fall depth | Flagged for manual review | Confirm the road class and whether alternating road high points are enabled.
 Network Settings | Maximum catchpit spacing | Flagged for manual review | Confirm the road class, drainage structure and design storm.
@@ -118,7 +119,7 @@ Rainfall | Rainfall IDF | Flagged for manual review | Select the rainfall statio
 
 ## Service AI settings
 
-Copilot can propose 29 of these settings. The other 43 are flagged for manual review.
+Check the network, pipe type and design event before reviewing a proposed value.
 
 ### Stormwater
 
@@ -141,11 +142,11 @@ Pipes | Pipe material roughness table | Flagged for manual review | Confirm pipe
 Structures | Minimum manhole wall distance | Can propose a value | 
 Structures | Maximum manhole deflection (degrees) | Can propose a value | 
 Structures | Manhole benching type | Flagged for manual review | Confirm the design event, surface and adopted calculation or loss method.
-Network Placement | Network placement parameters | Flagged for manual review | Confirm the road reserve, crossing geometry and permitted connection type.
+Network Placement | Network placement parameters | Can propose supported cells | Confirm the road reserve, crossing geometry and permitted connection type.
 Network Placement | Default Normal Lot Storm pipe connection | Flagged for manual review | Confirm the road reserve, crossing geometry and permitted connection type.
 Network Placement | Align inlets with lot side boundaries | Flagged for manual review | Confirm the road reserve, crossing geometry and permitted connection type.
 Network Placement | Allow inlet leads to saddle onto the main | Flagged for manual review | Confirm the road reserve, crossing geometry and permitted connection type.
-Network Clearances | Network clearance parameters | Flagged for manual review | Confirm the road reserve, crossing geometry and permitted connection type.
+Network Clearances | Network clearance parameters | Can propose supported cells | Confirm the road reserve, crossing geometry and permitted connection type.
 Capacity Assessment | Design storm sizing | Flagged for manual review | Confirm the design event, surface and adopted calculation or loss method.
 Capacity Assessment | Impervious Manning's n | Flagged for manual review | Confirm the design event, surface and adopted calculation or loss method.
 Capacity Assessment | Pervious Manning's n | Flagged for manual review | Confirm the design event, surface and adopted calculation or loss method.
@@ -168,7 +169,7 @@ Cover | Other area minimum cover | Can propose a value |
 Cover | Maximum network cover | Can propose a value | 
 Cover | Building minimum freeboard | Can propose a value | 
 Pipes | Default water supply barrel bend limits | Flagged for manual review | Confirm the permitted service arrangement, single-feed condition and layout.
-Network Placement | Network placement parameters | Flagged for manual review | Confirm the permitted service arrangement, single-feed condition and layout.
+Network Placement | Network placement parameters | Can propose supported cells | Confirm the permitted service arrangement, single-feed condition and layout.
 Network Placement | Maximum lots on a single feed | Flagged for manual review | Confirm the permitted service arrangement, single-feed condition and layout.
 Network Placement | Default Normal Lot Water Supply pipe connection | Flagged for manual review | Confirm the permitted service arrangement, single-feed condition and layout.
 Network Placement | Pair water laterals on shared side lot lines | Flagged for manual review | Confirm the permitted service arrangement, single-feed condition and layout.
@@ -198,7 +199,7 @@ Pipes | Pipe grades | Flagged for manual review | Use an exact pipe size row. Th
 Structures | Minimum manhole wall distance | Can propose a value | 
 Structures | Maximum manhole deflection angle (degrees) | Can propose a value | 
 Structures | Manhole benching type | Flagged for manual review | Confirm servicing arrangement, manhole detail and permission for shared laterals.
-Network Placement | Network placement parameters | Flagged for manual review | Confirm servicing arrangement, manhole detail and permission for shared laterals.
+Network Placement | Network placement parameters | Can propose supported cells | Confirm servicing arrangement, manhole detail and permission for shared laterals.
 Network Placement | Default Normal Lot Sanitary pipe connection | Flagged for manual review | Confirm servicing arrangement, manhole detail and permission for shared laterals.
 Network Placement | Pair sanitary laterals on shared side lot lines | Flagged for manual review | Confirm servicing arrangement, manhole detail and permission for shared laterals.
 Capacity Assessment | Flow sizing method | Flagged for manual review | Confirm the load method, design population and wet or dry flow basis.

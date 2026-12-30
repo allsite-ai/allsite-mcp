@@ -1,5 +1,7 @@
 # Link and initialise
 
+> **Dev pilot only.** Allsite MCP is not yet in production.
+
 **[Verify Dev first](README.md#verify-dev-first)** · [Rules](../AGENTS.md) · [Tools](../docs/tools.md) · [allsite-project-setup](../skills/claude/allsite-project-setup/SKILL.md)
 
 1. Match `civil3d_list_open_drawings` and `civil3d_get_site_summary` to the intended original. Never relink a shared original or open linked copies.

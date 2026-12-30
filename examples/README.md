@@ -1,5 +1,7 @@
 # Configs and prompts
 
+> **Dev pilot only.** Allsite MCP is not yet in production.
+
 The three pinned Windows examples are **standard channel only**. Start with [Account on the Allsite ribbon](../README.md#local-windows-plugin). Use these examples only for troubleshooting. For Dev recipes verify the environment before writing. The remote JSON is for direct HTTP only. Obtain the pilot bridge separately from your administrator. For manual setup choose **one** example, review with the user and merge only the new entry. Preserve other servers. Avoid duplicate registrations. Replace `<ABSOLUTE_MCP_ROOT>` with the expanded Windows path to the Mcp directory and `<VERSION>` with the folder named in current-version.txt. Double backslashes in JSON. Update pinned paths after upgrades.
 
 - [Claude Desktop Chat](claude_desktop_config.json)

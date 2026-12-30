@@ -1,5 +1,7 @@
 # Standards to settings • Dev pilot
 
+> **Dev pilot only.** Allsite MCP is not yet in production.
+
 **[Verify Dev first](README.md#verify-dev-first)** · [Rules](../AGENTS.md) · [Tools](../docs/tools.md)
 
 ## Local Dev extension
@@ -20,10 +22,9 @@ Ask the assistant to suggest grading settings from local standards. Confirm the 
 
 ## Hosted Civil API pilot
 
-Hosted settings tools are unavailable in standard production. These steps require an enabled pilot.
+For a document, follow [Configure project settings from standards](configure-project-settings.md). For a batch preview or reversal, use the same signed-in **Standards review** page.
 
-For a saved draft with an Allsite review link, follow [Configure project settings from standards](configure-project-settings.md). The steps below apply to the separate form-based proposal tools.
-
-1. **Write.** Ask before creating a proposal with `civil3d_propose_settings_change`. Check the exact changes and retain the proposal reference.
-2. **Write.** Only request `civil3d_apply_settings_change` with permission and a client that can display the MCP approval form. The engineer must approve in that form. Check `allsite_setting_change_status` and read back confirmed changes.
-3. If no form appears, leave pending, check status and stop. A typed yes, selected row or tool permission cannot substitute. Never use a generic setter to bypass approval.
+1. **Preview.** Ask before calling `civil3d_propose_settings_change`. Confirm the project, values and units. Keep the proposal ID.
+2. **Get the link.** With permission, call `civil3d_apply_settings_change` with that ID. It returns a review link. The project stays unchanged.
+3. **Review.** The engineer opens the link in Allsite, checks the exact changes and chooses whether to apply or decline. Never split the batch into direct edits to bypass review.
+4. **Verify.** Check `allsite_setting_change_status` and read the settings back. If the link expired or the outcome is uncertain, stop and check project history before retrying.

@@ -1,5 +1,7 @@
 # Microsoft 365 Copilot pilot • tenant administrator
 
+> **Dev pilot only.** Allsite MCP is not yet in production.
+
 Ask the pilot administrator for the preconfigured ZIP. Have IT verify the publisher, OAuth registration and consent. Keep IDs and credentials private. Record effective policies and assignments privately, then limit the pilot to approved users with Allsite project access.
 
 | Check in order | What it unlocks | Missing or blocked |
@@ -28,6 +30,8 @@ This lets other Teams apps in the permitted tenant use the registration. Review 
 4. For diagnostics, enter `-developer on` before the prompt. In **Agent debug info**, a `U_` prefix indicates a personal upload and `T_` indicates the organisation copy. Look for one executed `list_projects` action and actual project results. Turn diagnostics off with `-developer off`. Keep raw debug data and project names private.
 
 ## Updating an existing catalogue entry for a single pilot user
+
+Update the existing **Allsite.ai Dev** entry. The server can change available tools, including writes, without a new ZIP. After an update, check the available actions in a fresh chat and verify a familiar project with a read. An older package can still see new tools.
 
 1. Check the agent's publisher and version in **Details**. Check the registry even if Integrated apps search returns no results.
 2. In **Users → Available to**, choose **Specific users or groups**, select the pilot user's exact work account and save. Verify the saved list before publishing the update. Changing availability on an existing shared deployment can affect its current users.

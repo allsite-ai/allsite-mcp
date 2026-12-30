@@ -1,5 +1,7 @@
 # Level AI and non-viability
 
+> **Dev pilot only.** Allsite MCP is not yet in production.
+
 **[Verify Dev first](README.md#verify-dev-first)** · [Rules](../AGENTS.md) · [Tools](../docs/tools.md) · [allsite-diagnose-non-viability](../skills/claude/allsite-diagnose-non-viability/SKILL.md)
 
 1. Confirm grading extent, surfaces, parcels, corridors and settings. **Write.** Ask before `civil3d_level_ai_prepare` saves the DWG including existing edits. Review `civil3d_get_validation_report` and resolve blockers.

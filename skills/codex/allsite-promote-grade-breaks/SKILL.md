@@ -3,6 +3,8 @@ name: allsite-promote-grade-breaks
 description: Add grade breaks (retaining walls) to an Allsite model by promoting potential grade breaks into real ones. Use when asked to add, promote or convert potential grade breaks, whatif walls or retaining walls - by type (frontage, internal, external, rear, side), by area, from the current selection, or along a non-viable Level AI spine - after a Layout Assist run has generated potential walls, or when a Level AI run came back non-viable and needs more walls before a re-run.
 ---
 
+> **Dev pilot only.** Allsite MCP is not yet in production.
+
 **Operating rules take precedence throughout.** Read first. Confirm the original DWG, project and units. One owner per drawing. Never open linked copies. Ask the engineer before every write, including selection, export, review points and Prepare (which saves the DWG). Require any client approval form. Stop on unsupported tools, ambiguous targets or unexpected results.
 
 # Add grade breaks to an Allsite model

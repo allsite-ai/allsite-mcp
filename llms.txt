@@ -1,6 +1,6 @@
 # Allsite MCP
 
-> In development. Dev or approved pilot only. Require human approval for writes.
+> **Dev pilot only.** Allsite MCP is not yet in production. Require human approval for writes.
 
 ## Choose a route
 - [Local DWG on Windows](https://github.com/allsite-ai/allsite-mcp/blob/main/README.md#local-windows-plugin)

@@ -1,5 +1,7 @@
 # Prepare and convert road centrelines
 
+> **Dev pilot only.** Allsite MCP is not yet in production.
+
 **[Verify Dev first](README.md#verify-dev-first)** · [Rules](../AGENTS.md) · [Tools](../docs/tools.md) · [allsite-project-setup](../skills/claude/allsite-project-setup/SKILL.md)
 
 1. Inspect the named source layers, intended junctions and existing alignments. Confirm which road continues at each junction.
